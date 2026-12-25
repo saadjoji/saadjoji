@@ -1,0 +1,60 @@
+<!-- Profile README for github.com/saadjoji -->
+
+<div align="center">
+
+# Hi, I'm Saad 👋
+### Web App Builder · Independent Developer
+
+I enjoy turning ideas into useful, simple, and accessible digital experiences.
+
+**أهلاً بك في ملفي الشخصي — أعمل على تطوير تطبيقات ويب ومشاريع رقمية عملية.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-saadjoji-181717?style=for-the-badge&logo=github)](https://github.com/saadjoji)
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+- I build web-based projects with a focus on usability and clean interfaces.
+- I enjoy improving existing projects, solving practical problems, and learning by building.
+- Currently working on **Noor Quran (نور القرآن)**, a Quran reading experience with careful attention to reliable Quranic text and reading usability.
+
+## 🚀 Featured Project
+
+### [نور القرآن — Noor Quran](https://github.com/saadjoji/qrapp)
+
+A responsive Quran web app project focused on a clear Arabic reading experience.
+
+- Arabic-first, responsive interface
+- Reading progress and bookmarks
+- PWA support and offline foundation
+- Ongoing work on verified Quran text integration
+
+[Open the project](https://github.com/saadjoji/qrapp) · [View the live app](https://saadjoji.github.io/qrapp)
+
+## 🧰 Tools & Technologies
+
+<p>
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222">
+  <img alt="Progressive Web Apps" src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white">
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white">
+</p>
+
+## 📌 What I'm Focused On
+
+- Building practical web applications
+- Improving responsive design and user experience
+- Making web apps installable and reliable
+- Developing **Noor Quran** with accuracy and care
+
+---
+
+<div align="center">
+
+*Thanks for visiting — feel free to explore my repositories.*
+
+</div>
