@@ -1,6 +1,10 @@
 <!-- Profile README for github.com/saadjoji -->
 
 <div align="center">
+  <img src="assets/saad-banner.svg" alt="SAAD — Web App Builder" width="100%">
+</div>
+
+<div align="center">
 
 # Hi, I'm Saad 👋
 ### Web App Builder · Independent Developer
@@ -23,7 +27,7 @@ I enjoy turning ideas into useful, simple, and accessible digital experiences.
 
 ## 🚀 Featured Project
 
-### [نور القرآن — Noor Quran](https://github.com/saadjoji/qrapp)
+### [نور القرآن — Noor Quran](https://github.com/saadjoji/qrapp/tree/noor-quran-v2/v2)
 
 A responsive Quran web app project focused on a clear Arabic reading experience.
 
@@ -32,7 +36,7 @@ A responsive Quran web app project focused on a clear Arabic reading experience.
 - PWA support and offline foundation
 - Ongoing work on verified Quran text integration
 
-[Open the project](https://github.com/saadjoji/qrapp) · [View the live app](https://saadjoji.github.io/qrapp)
+[Open Noor Quran V2](https://github.com/saadjoji/qrapp/tree/noor-quran-v2/v2)
 
 ## 🧰 Tools & Technologies
 
