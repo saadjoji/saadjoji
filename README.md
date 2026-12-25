@@ -48,6 +48,13 @@ A responsive Quran web app project focused on a clear Arabic reading experience.
   <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white">
 </p>
 
+## 📊 GitHub Statistics
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=saadjoji&show_icons=true&hide_border=true&bg_color=0b1220&title_color=d8ad45&icon_color=39a978&text_color=e6edf3" alt="GitHub account statistics">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saadjoji&layout=compact&hide_border=true&bg_color=0b1220&title_color=d8ad45&text_color=e6edf3" alt="Most used languages">
+</div>
+
 ## 📌 What I'm Focused On
 
 - Building practical web applications
