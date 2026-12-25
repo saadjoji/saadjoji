@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="360" viewBox="0 0 1500 360" role="img" aria-labelledby="title desc">
+<title id="title">SAAD — Web App Builder</title><desc id="desc">Navy, emerald and gold developer banner.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050b16"/><stop offset=".58" stop-color="#0b1726"/><stop offset="1" stop-color="#071b19"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0a6"/><stop offset=".45" stop-color="#d8ad45"/><stop offset="1" stop-color="#9a6a1d"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#0c8a5c" stop-opacity=".3"/><stop offset="1" stop-color="#0c8a5c" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M21 0L42 21 21 42 0 21Z" fill="none" stroke="#b78a31" stroke-opacity=".12"/></pattern>
+</defs>
+<rect width="1500" height="360" rx="26" fill="url(#bg)"/><rect width="1500" height="360" rx="26" fill="url(#grid)"/>
+<circle cx="1260" cy="170" r="330" fill="url(#glow)"/><path d="M0 290 Q380 210 720 320 T1500 260" fill="none" stroke="#1b8058" stroke-opacity=".35" stroke-width="2"/>
+<g transform="translate(110 65)"><circle cx="112" cy="112" r="102" fill="#081321" stroke="url(#gold)" stroke-width="4"/><circle cx="112" cy="112" r="88" fill="none" stroke="#1b8058" stroke-width="2" stroke-dasharray="3 9"/><text x="112" y="151" text-anchor="middle" font-family="Georgia,serif" font-size="142" fill="url(#gold)">S</text><path d="M171 169q30-36 37-70m-31 61q-8-28-28-38m40 24q3-25 23-39" fill="none" stroke="#38a875" stroke-width="5" stroke-linecap="round"/></g>
+<g text-anchor="middle"><text x="755" y="142" font-family="Arial,sans-serif" font-size="82" font-weight="700" letter-spacing="12" fill="url(#gold)">SAAD</text><path d="M555 166H955" stroke="url(#gold)" stroke-width="2"/><text x="755" y="213" font-family="Arial,sans-serif" font-size="30" letter-spacing="5" fill="#f1f4f7">WEB APP BUILDER</text><text x="755" y="263" font-family="Arial,sans-serif" font-size="25" fill="#49bd83">Building useful digital experiences</text></g>
+<g transform="translate(1190 72)" fill="none" stroke="url(#gold)" stroke-width="3" opacity=".8"><path d="M0 190V82Q0 20 78 0q78 20 78 82v108"/><path d="M30 190V91q0-37 48-52 48 15 48 52v99"/><path d="M18 190H138"/><path d="M47 145h62l-31-24z" fill="#d6ad4b" fill-opacity=".14"/><path d="M78 121v-37m-14 37h28" stroke="#39a978"/></g>
+<text x="755" y="325" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" letter-spacing="3" fill="#aeb9c7">WEB APPS  •  PWA  •  JAVASCRIPT  •  ISLAMIC PROJECTS</text>
+<rect x="1" y="1" width="1498" height="358" rx="25" fill="none" stroke="#d3aa4b" stroke-opacity=".45" stroke-width="2"/>
+</svg>
