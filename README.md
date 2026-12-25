@@ -21,8 +21,8 @@ I enjoy turning ideas into useful, simple, and accessible digital experiences.
 
 ## 👨‍💻 About Me
 
-- I build web-based projects with a focus on usability and clean interfaces.
-- I enjoy improving existing projects, solving practical problems, and learning by building.
+- I build and explore web-based projects, focusing on usability and clean interfaces.
+- I enjoy improving projects, solving practical problems, and learning by building.
 - Currently working on **Noor Quran (نور القرآن)**, a Quran reading experience with careful attention to reliable Quranic text and reading usability.
 
 ## 🚀 Featured Project
@@ -37,6 +37,12 @@ A responsive Quran web app project focused on a clear Arabic reading experience.
 - Ongoing work on verified Quran text integration
 
 [Open Noor Quran V2](https://github.com/saadjoji/qrapp/tree/noor-quran-v2/v2)
+
+## 🗂️ More Repositories
+
+Beyond the featured Quran app, I keep a collection of experiments, prototypes, and web projects on GitHub.
+
+[![Explore repositories](https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/saadjoji?tab=repositories)
 
 ## 🧰 Tools & Technologies
 
